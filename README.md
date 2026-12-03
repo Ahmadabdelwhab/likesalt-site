@@ -23,7 +23,7 @@ when changes are pushed to `main`.
 2. In Cloudflare, open **likesalt.net > DNS > Records** and add these records:
    - Four `A` records for `@`, with values `185.199.108.153`,
      `185.199.109.153`, `185.199.110.153`, and `185.199.111.153`
-   - A `CNAME` record for `www` pointing to `scuolapay.github.io`
+   - A `CNAME` record for `www` pointing to `Ahmadabdelwhab.github.io`
 
    Set each record to **DNS only** (gray cloud) while setting up GitHub Pages.
 3. In **Settings > Pages**, set the custom domain to `likesalt.net` and enable
