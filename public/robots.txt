@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://likesalt.net/sitemap.xml

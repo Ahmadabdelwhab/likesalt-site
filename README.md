@@ -13,6 +13,13 @@ N_PREFIX="$HOME/.n" n exec 26.14.0 npm run dev
 
 Create a production build with `N_PREFIX="$HOME/.n" n exec 26.14.0 npm run build`.
 
+## SEO
+
+The page title, description, canonical URL, social preview metadata, and
+structured data are in `index.html`. Crawler rules and the sitemap are in
+`public/robots.txt` and `public/sitemap.xml`. Update the page copy and metadata
+with the channel's actual topic once it is decided.
+
 ## GitHub Pages
 
 The workflow in `.github/workflows/pages.yml` builds the app and deploys `dist`
